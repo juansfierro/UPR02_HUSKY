@@ -1,0 +1,7 @@
+/manipulators/
+/platform/
+/sensors/
+robot.srdf
+robot.srdf.xacro
+robot.urdf.xacro
+setup.bash
