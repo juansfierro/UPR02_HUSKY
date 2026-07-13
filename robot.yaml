@@ -37,7 +37,7 @@ platform:
       parent: rear_bumper_mount
     - name: top_plate
       type: a200.top_plate
-      model: pacs
+      model: default
       parent: default_mount
       xyz: [0.0, 0.0, 0.0]
       rpy: [0.0, 0.0, 0.0]
@@ -80,7 +80,7 @@ sensors:
       urdf_enabled: true
       launch_enabled: true
       parent: base_link
-      xyz: [0.0, 0.0, 0.0]
+      xyz: [0.0, 0.0, 0.1]
       rpy: [0.0, 0.0, 0.0]
       ros_parameters:
         nmea_navsat_driver:
